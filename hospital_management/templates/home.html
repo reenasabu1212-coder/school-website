@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Management Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        .links {
+            margin-top: 30px;
+        }
+        a {
+            display: inline-block;
+            margin: 10px;
+            padding: 15px 25px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 18px;
+        }
+        a:hover {
+            background: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hospital Management System</h1>
+    <p>Welcome! Please choose a section:</p>
+    
+    <div class="links">
+        <a href="{% url 'doctor_list' %}">Doctors</a>
+        <a href="{% url 'staff_list' %}">Staff</a>
+        <a href="{% url 'patient_list' %}">Patients</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<h2>Staff Members</h2>
+<a href="{% url 'staff_create' %}">Add Staff</a>
+<ul>
+  {% for s in staff_members %}
+    <li>
+      {{ s.name }} ({{ s.role }})
+      <a href="{% url 'staff_update' s.pk %}">Edit</a>
+      <a href="{% url 'staff_delete' s.pk %}">Delete</a>
+    </li>
+  {% endfor %}
+</ul>

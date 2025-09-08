@@ -1,0 +1,11 @@
+<h2>Patients</h2>
+<a href="{% url 'patient_create' %}">Add Patient</a>
+<ul>
+  {% for p in patients %}
+    <li>
+      {{ p.name }} ({{ p.gender }}, Age: {{ p.age }})
+      <a href="{% url 'patient_update' p.pk %}">Edit</a>
+      <a href="{% url 'patient_delete' p.pk %}">Delete</a>
+    </li>
+  {% endfor %}
+</ul>
